@@ -2,6 +2,18 @@
 
 A high-performance Windows C GUI-based batch image processing tool designed for modern workflows with maximum speed and I/O throughput efficiency.
 
+> **ResizerC was an experiment, and it is superseded by [ConvertForm](https://github.com/rockenrooster/ConvertForm).**
+> It was written in C (with [ResizerRust](https://github.com/rockenrooster/ResizerRust)) to see how much faster than
+> [Resizer3](https://github.com/rockenrooster/Resizer3) a native rewrite could be. ConvertForm, the result, converts
+> images, audio and video in one window. New users should start there.
+
+<p align="center">
+  <img src="docs/images/main-window.png" width="836" alt="ResizerC's window: the file list on the left; output path, statistics, format, quality, resolution, max resolution and threads on the right; and the Convert button">
+</p>
+
+**Download:** `ResizerC.exe` from the [latest release](https://github.com/rockenrooster/ResizerC/releases/latest)
+(Windows x64, one file, nothing to install).
+
 ## Features
 
 - **Drag-and-drop batch input** - Drop individual files or entire folders (recursively scanned)
@@ -205,10 +217,4 @@ ResizerC/
 
 ## Changelog
 
-### Version 1.0.0
-- Initial release
-- Support for JPEG, PNG, WebP, BMP, TIFF, ICO formats
-- Drag-and-drop files and folders
-- Multithreaded processing
-- Settings persistence
-- GitHub Release update checks
+See [CHANGELOG.md](CHANGELOG.md).
